@@ -1,0 +1,4 @@
+name = "NonlinearConductivity"
+uuid = "2f8b8ad1-b593-47f8-b492-d2b1157c9d8e"
+authors = ["YoshihiroMichishita-SU <yoshihiro.michishita.academia@gmail.com>"]
+version = "0.1.0"
